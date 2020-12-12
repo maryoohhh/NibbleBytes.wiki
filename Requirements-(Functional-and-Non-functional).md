@@ -28,3 +28,16 @@ Even though there are a lot of food ordering application that already exists in 
 
 * The application will enable people to find small local businesses that are usually aren’t part of these known apps due to steep fees.
 * Zero service fees
+
+## Technical Process
+
+The application will require tech stack such as:
+
+* Front-end development
+  - Next.js
+  - React
+  - GraphQL
+* Backend development
+  - Strapi
+* Payment processor
+  - Stripe
