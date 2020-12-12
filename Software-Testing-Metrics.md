@@ -55,3 +55,4 @@ For example, in unit testing, we have five different test cases developed in 10 
 
 One can also use this TCP value with previous releases and draw conclusions based on trend. For example,
 
+![TCP Trend](https://github.com/maryoohhh/NibbleBytes/blob/main/images/tcp.png)
