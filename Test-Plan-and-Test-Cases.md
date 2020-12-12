@@ -9,6 +9,7 @@ This document includes
     * [Systems Test](#Systems-Test)
   * [Testing Type](#Testing-Type)
   * [Risks and Issues](#Risks-and-Issues)
+* [Test Objectives](#Test-Objectives)
 * [Test Criteria](#Test-Criteria)
 * [Test Environment](#Test-Environment)
 * [Test Cases](#Test-Cases)
