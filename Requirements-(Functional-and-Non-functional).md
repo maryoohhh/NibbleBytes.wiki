@@ -8,6 +8,14 @@ Users should be able to:
 * Order meals
 * Checkout 
 
+## Initial UI Design
+
+![Restaurant Page](https://github.com/maryoohhh/NibbleBytes/blob/main/images/UI_1.png)
+
+![Dishes Page](https://github.com/maryoohhh/NibbleBytes/blob/main/images/UI_2.png)
+
+![Checkout Page](https://github.com/maryoohhh/NibbleBytes/blob/main/images/UI_3.png)
+
 ## UML
 
 Unified Modeling Language (UML) is a standardized modeling language consisting of an integrated set of diagrams, developed to help system and software developers for specifying, visualizing, constructing, and documenting the artifacts of software systems, as well as for business modeling and other non-software systems.
