@@ -1,6 +1,17 @@
 # Overview
 
-This purpose of this is to provide a test plan including test cases for the system designed. It will indicate and explain the process model to be used for the development of the system. This paper will include test strategy, test objectives, test criteria, resource planning, test environment, test deliverables, and test cases.
+This purpose of this is to provide a test plan including test cases for the system designed. It will indicate and explain the process model to be used for the development of the system.
+
+This document includes
+* [Test Strategy](#Test-Strategy)
+  * [Scope of Testing](#Scope-of-Testing)
+    * [Unit Test](#Unit-Test)
+    * [Systems Test](#Systems-Test)
+  * [Testing Type](#Testing-Type)
+  * [Risks and Issues](#Risks-and-Issues)
+* [Test Criteria](#Test-Criteria)
+* [Test Environment](#Test-Environment)
+* [Test Cases](#Test-Cases)
 
 ## Test Strategy
 
